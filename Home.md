@@ -1,6 +1,6 @@
 This is the wiki for my Parkinson's glove trials. Here is the first version made with cell phone speakers as the vibrating elements.
 
-![](https://www.dropbox.com/s/fd3xt3wp4wtwzgs/IMG_4531.png?raw=1)
+![](https://www.dropbox.com/s/fd3xt3wp4wtwzgs/IMG_4531.png?raw=true)
 
 ![](https://www.dropbox.com/s/29klv5gvht1p6l3/IMG_4532.png?dl=0)
 
